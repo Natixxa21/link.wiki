@@ -1,7 +1,6 @@
 <html>
 <head>
-<title>Kreatywny Klub</title>
-<link rel="icon" href="logo.jpg" type="image/x-icon">
+
 
 </head>
 <body bgcolor="lightpink">
@@ -9,8 +8,7 @@
 <h1>Kreatywny Klub</h1>
 <h2>Nasza Oficjalna Strona Internetowa</h2>
 <br><br>
-<img SRC="logo.jpg"  width="350" height="350">
-<br><br><br>
+
 <h2>Uwaga!!!<br>
 Na naszych mediach społecznościowych(Facebook, Instagram)<br>
 Na bierząco informujemy o imprezach,<br>
@@ -27,7 +25,7 @@ które będą odbywać się w naszym klubie (np Dyniówka, Andrzejki, Mikołajki
 adres e-mail: kreatywnyklub.md@gmail.com<br>
 media społecznościowe:<br>
 Facebook:<a href="https://www.facebook.com/KreatywnyKlub/about?locale=pl_PL" target="_blank">Kreatywny Klub </a> <br>
-Instagram:<a href="https://www.instagram.com/kreatywny_klub/" target="_blank">kreatywny_klub </a> <br><br>
+Instagram: <a href="https://www.instagram.com/kreatywny_klub/" target="_blank">kreatywny_klub </a> <br><br>
 (Na wszelkie pytania z chęcią odpowiemy<br> na naszym Messengerze lub pod numerem telefonu.)
 </h3><br><br>
 <h1>Kreatywne Urodzinki:</h1><br>
@@ -80,7 +78,7 @@ Podczas których zapewniamy takie atracje jak:<br>
 <h1>Warsztaty w Szkołach i Przedszkolach:</h1><br>
  
 
-<img src="plakat.jpg" width="650" height="300">
+
 
 
 </center>
